@@ -117,10 +117,17 @@ Aplikasi web berbasis Laravel untuk mengelola operasional harian bengkel motor d
 
 ## Screenshot Tampilan Aplikasi
 
-- *Tambahkan screenshot halaman Login, Dashboard, Stok Sparepart/Jasa, Pelanggan & Kendaraan (Motor/Mobil), Detail Nota Servis & Struk 58mm, serta Laporan Omzet di sini.*
+### 1. Halaman Login (Owner & Mekanik)
+![Halaman Login](screenshots/1-login.png)
 
----
+### 2. Dashboard Statistik Silmy Garage
+![Dashboard](screenshots/2-dashboard.png)
 
+### 3. Transaksi & Nota Servis
+![Transaksi Servis](screenshots/3-servis.png)
+
+### 4. Laporan Omzet & Laba Bersih
+![Laporan Omzet](screenshots/4-laporan.png)
 ## Tautan Video Demonstrasi
 
 - **YouTube:** [Tempelkan Link Video Demo YouTube Anda di Sini]
