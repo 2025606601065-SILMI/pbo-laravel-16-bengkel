@@ -6,9 +6,9 @@ Aplikasi web berbasis Laravel untuk mengelola operasional harian bengkel motor d
 
 ## Identitas Mahasiswa
 
-- **Nama:** [Isi Nama Lengkap Anda]
-- **NPM:** [Isi NPM Anda]
-- **Kelas:** [Isi Kelas Praktikum PBO Anda]
+- **Nama:** Silmi Uzma
+- **NPM:** 2025606601065
+- **Kelas:** PBO - A
 - **Tema Project:** Sistem Informasi Bengkel Motor & Mobil
 
 ---
