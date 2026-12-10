@@ -8,7 +8,7 @@ Aplikasi web berbasis Laravel untuk mengelola operasional harian bengkel motor d
 
 - **Nama:** Silmi Uzma
 - **NPM:** 2025606601065
-- **Kelas:** PBO - A
+- **Kelas:** PBO - B
 - **Tema Project:** Sistem Informasi Bengkel Motor & Mobil
 
 ---
