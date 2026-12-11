@@ -130,4 +130,4 @@ Aplikasi web berbasis Laravel untuk mengelola operasional harian bengkel motor d
 ![Laporan Omzet](screenshots/4-laporan.png)
 ## Tautan Video Demonstrasi
 
-- **YouTube:** [Tempelkan Link Video Demo YouTube Anda di Sini]
+- **YouTube:** (https://youtu.be/guyfIGjBaR8)
